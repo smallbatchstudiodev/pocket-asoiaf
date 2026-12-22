@@ -1,0 +1,25 @@
+name: Card Data / Rules Correction
+description: Report a typo, wrong point cost, or outdated card text
+title: "[Card Data]: "
+labels: ["card-data"]
+body:
+  - type: input
+    id: faction
+    attributes:
+      label: Faction
+      placeholder: "e.g. Stark, Lannister, Neutral"
+    validations:
+      required: true
+  - type: input
+    id: card_name
+    attributes:
+      label: Unit / Attachment / NCU / Tactics Card Name
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What needs to be corrected?
+      description: Please include the expected text, points, or stat value.
+    validations:
+      required: true

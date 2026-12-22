@@ -1,0 +1,17 @@
+name: Feature Request
+description: Suggest an improvement or new feature for Pocket ASOIAF
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like to see?
+    validations:
+      required: true
+  - type: textarea
+    id: use_case
+    attributes:
+      label: How would this help during list building or a game?
+    validations:
+      required: false
