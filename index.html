@@ -44,7 +44,7 @@
 
     main {
       width: 100%;
-      max-width: 520px;
+      max-width: 860px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 16px;
@@ -53,12 +53,13 @@
       box-shadow: 0 12px 32px rgba(0, 0, 0, 0.14);
     }
 
-    img {
+    .hero {
       display: block;
       width: 100%;
+      max-width: 280px;
       height: auto;
       border-radius: 10px;
-      margin-bottom: 1.5rem;
+      margin: 0 auto 1.25rem;
     }
 
     h1 {
@@ -72,13 +73,51 @@
       font-size: 1.05rem;
       color: var(--muted);
     }
+
+    .flavor {
+      max-width: 560px;
+      margin: 0.75rem auto 0;
+      font-size: 0.95rem;
+    }
+
+    .screenshots {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+
+    .shot {
+      overflow: hidden;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .shot img {
+      display: block;
+      width: 100%;
+      height: auto;
+      margin-top: -6.5%;
+    }
+
+    @media (max-width: 640px) {
+      .screenshots {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
   <main>
-    <img src="splash_preview.png" alt="Pocket ASOIAF" />
+    <img class="hero" src="splash_preview.png" alt="Pocket ASOIAF" />
     <h1>Pocket ASOIAF</h1>
     <p>Coming in 2027 to the Google Play Store.</p>
+    <p class="flavor">Build armies, detailed viewer for active army, and card lookup.</p>
+    <div class="screenshots">
+      <div class="shot"><img src="screen_builder.png" alt="Army Builder screen" /></div>
+      <div class="shot"><img src="screen_active_army.png" alt="Active Army screen" /></div>
+      <div class="shot"><img src="screen_lookup.png" alt="Lookup screen" /></div>
+    </div>
   </main>
 </body>
 </html>
